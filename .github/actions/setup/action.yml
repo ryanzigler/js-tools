@@ -3,13 +3,13 @@ description: Install the Node.js runtime and pinned pnpm workspace dependencies.
 inputs:
   node-version:
     description: Node.js version
-    default: "24"
+    default: "26"
 runs:
   using: composite
   steps:
-    - uses: actions/setup-node@v6
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: ${{ inputs.node-version }}
-    - uses: pnpm/action-setup@v5
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       with:
         run_install: true
